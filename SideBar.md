@@ -1,6 +1,6 @@
 * [Home](https://github.com/mjungjohann/Integraciones/wiki/Home)
 * [Introducción WebService Rest](https://github.com/mjungjohann/Integraciones/wiki/WebService-Rest-Introducci%C3%B3n)
-  * [Ejemplo en java (webService Rest)](https://github.com/mjungjohann/Integraciones/wiki/Rest-Post-java)
+  * [Ejemplo en java](webService Rest)(https://github.com/mjungjohann/Integraciones/wiki/Rest-Post-java)
 * [Introducción WebService SOAP](https://github.com/mjungjohann/Integraciones/wiki/WebService-SOAP-Introducci%C3%B3n)
   * [Ejemplo en java] (WebService SOAP)(https://github.com/mjungjohann/Integraciones/wiki/SOAP-POST-java)
 
