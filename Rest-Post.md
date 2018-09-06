@@ -3,7 +3,7 @@
 Ademas del main es necesario el metodo que esta en la zona inferior.
 
 
-
+````
 package test;
 
 import java.io.DataOutputStream;
@@ -30,33 +30,37 @@ public class TestPost {
     public static void main(String[] args) {
         
        try{
-           
-       File file = new File("UrlArchivo");
-       doTrustToCertificates();  
-       InputStream input = new FileInputStream(file);
-       
+                //se selecciona el archivo
+                File file = new File("UrlArchivo");
+                //metodo necesario el cual esta en la parte inferior del main
+                doTrustToCertificates();  
+                InputStream input = new FileInputStream(file);
+                //documento convertido a string
                 StringWriter w = new StringWriter();
                 IOUtils.copy(input, w, "ISO-8859-1");
                 String archivo = w.toString(); 
-                
-                
-                
-               
-                HttpsURLConnection connection = (HttpsURLConnection) new URL(URL).openConnection();                                    
-
+                //url del web service
+                HttpsURLConnection connection = (HttpsURLConnection) new URL(URL).openConnection(); 
+                                   
+                //parametros de envio
                 connection.setDoOutput(true);
                 connection.setDoInput(true);
+                //metodo de envio
                 connection.setRequestMethod("POST");
                 connection.addRequestProperty("Content-Type", "application/xml");
                 connection.addRequestProperty("rut", "Rut Empresa");
+                //envio del token
                 connection.addRequestProperty("Authorization","Bearer "+"Token");
+                //tipo de archivo a enviar
                 connection.addRequestProperty("tipo", "Tipo de archivo");
                 DataOutputStream os = new DataOutputStream(connection.getOutputStream());
                 os.writeBytes(archivo);
                 os.close();
-
+                 
+                //respuesta del web service en xml
                 InputStream salida = connection.getInputStream();
-
+                
+                //archivo es tomado y se convierte a String
                 StringWriter writer = new StringWriter();
                 IOUtils.copy(salida, writer, "ISO-8859-1");
                 String respuesta = writer.toString();
@@ -109,3 +113,4 @@ public class TestPost {
     
 }
 
+````
