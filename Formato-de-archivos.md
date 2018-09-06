@@ -1,5 +1,11 @@
 # formato archivos
 
-Existen 5 tipos de archivos 4 txt:
+Para su comodidad existen 5 tipos de documentos 4 txt y 1 archivo xml.
+
+* Txt A 
+* Txt G 
+* Txt M 
+* Txt F
+* XML
 
 
