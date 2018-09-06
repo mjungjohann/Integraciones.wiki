@@ -116,19 +116,19 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Tasa Impuesto adicional 1:**** En ese campo se debe colocar la tasa de impuesto adicional.
 
-****Monto impuesto adicional 1:**** ........
+****Monto impuesto adicional 1:**** Monto del impuesto adicional.
 
-****Código tipo impuesto adicional 2:**** .................
+****Código tipo impuesto adicional 2:**** En este campo debe ir el código de impuesto adicional o retención (ségun tabla SII).
 
-****Tasa Impuesto adicional 2:**** ...........
+****Tasa Impuesto adicional 2:**** En ese campo se debe colocar la tasa de impuesto adicional.
 
-****Monto impuesto adicional 2:**** ...............
+****Monto impuesto adicional 2:**** Monto del impuesto adicional.
 
-****Código tipo impuesto adicional 3:**** ...............
+****Código tipo impuesto adicional 3:**** En este campo debe ir el código de impuesto adicional o retención (ségun tabla SII).
 
-****Tasa Impuesto adicional 3:**** .................
+****Tasa Impuesto adicional 3:**** En ese campo se debe colocar la tasa de impuesto adicional.
 
-****Monto impuesto adicional 3:**** ...............
+****Monto impuesto adicional 3:**** Monto del impuesto adicional.
 
 ****IVA no retenido:**** Solo para Facturas de Compra en que hay retención de IVA para el Emisor y NC/ND que referencian Facturas de Compra el igual a 0
 
@@ -164,6 +164,64 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ### ******En este caso el separador esta en la linea 14.******
 
-## 
+## Linea 15 (Descuentos y/o Recargos)
+
+****Tipo Movimiento:**** El valor deber ser igual a "D" Descuento o "R" Recargo.
+
+****Glosa:**** Especificación de Descuento o Recargo.
+
+****Tipo de valor:**** En este campo se especifica si el descuento o recargo es por un porcentaje o por un monto.
+
+****Valor:****  Monto del descuento o recargo global.
+
+****Indicador de facturación/ extensión:**** En este campo se indica si el descuento o recargo afecta a ítems/productos exentos o no afectos.
+
+### ******En este caso el separador ~ esta en la linea  14.******
+
+## Linea 15 (Referencias)
+
+****Tipo de documento:**** Tipo de documento al cual se esta referenciando.
+
+****Indicador global de referencia:**** Se utiliza si la nota de créd. o déb. no hace referencia a ningún documento, sino que al cliente en si.  En este caso, el folio de ref = 0, y este indicado se coloca en 1.
+
+****Folio del documento:**** folio del documento al cual esta referenciando.
+
+****Fecha de Emisión del Dcto de referencia.****
+
+****Código de referencia:****  ****Este campo es obligatorio en notas de crédito-débito.****
+
+****Glosa referencia:**** razón por la cual esta referenciando el documento. 
+
+****Rut otro contribuyente:**** En este campo se agrega el Rut de otro contribuyente, solo es aplicable para facturas de compra electrónica: solo si el tipo de referencia es de tipo tributario y fue emitido por otro contribuyente.
+
+### ******En este caso el separador ~ esta en la linea  16.******
+
+## Linea 17 (Datos adjuntos) 
+
+****Dato adjunto 1:**** Dato adjunto 1 (Este dato se imprime en zona del receptor del documento).
+
+****Dato adjunto 2:**** Dato adjunto 2 (Este dato se imprime en zona del receptor del documento).
+
+****Dato adjunto 3:**** Dato adjunto 3 (Este dato se imprime en zona del receptor del documento).
+
+****Observación:**** Este dato se visualizara en la factura en la parte inferior izquierda donde dice observación.
+
+****Mail receptor:**** Este campo es requerido para mail por mandato.
+
+****Mail emisor:**** Mail del emisor del documento(Casilla administrada por el cliente).
+
+****Subject:**** Este campo es requerido para mail por mandato. El campo opcionalmente puede ser definido por el cliente. Por defecto se despliega la siguiente glosa "Nombre del documento" de "Nombre Empresa".
+
+****Dato Adicionales que no se imprimen 1:**** Dato adicional que no se imprime(valido para adicionales o personalizaciones).
+
+****Datos adicionales que no se imprimen 2:**** Dato adicional que no se imprime(valido para adicionales o personalizaciones).
+
+****Datos adicionales que no se imprimen 3:**** Dato adicional que no se imprime(valido para adicionales o personalizaciones).
+
+****Nombre de impresora:**** Se debe indicar en este campo el nombre de la impresora en Windows(la impresora recién nombrada debe estar en RED y visible desde el servidor en el que se ejecuta WinDTEService).
+
+****Numero de Copias:**** Cantidad de copias que se imprimirán.
+
+
 
 
