@@ -1,4 +1,4 @@
-* [Home](https://github.com/mjungjohann/Integraciones/wiki/Home)
+* [Inicio](https://github.com/mjungjohann/Integraciones/wiki/Home)
 * [Introducción WebService Rest](https://github.com/mjungjohann/Integraciones/wiki/WebService-Rest-Introducci%C3%B3n)
   * [POST Rest en java](https://github.com/mjungjohann/Integraciones/wiki/Rest-Post-java)
 * [Introducción WebService SOAP](https://github.com/mjungjohann/Integraciones/wiki/WebService-SOAP-Introducci%C3%B3n)
