@@ -22,3 +22,6 @@ D|DESCUENTO|$|15360|0|}
 ~
 \
 ````
+
+El siguiente txt sera explicado desde izquierda a derecha.
+
