@@ -178,7 +178,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ### ******En este caso el separador ~ esta en la linea  14.******
 
-## Linea 15 (Referencias)
+## Linea 17 (Referencias)
 
 ****Tipo de documento:**** Tipo de documento al cual se esta referenciando.
 
@@ -194,9 +194,9 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Rut otro contribuyente:**** En este campo se agrega el Rut de otro contribuyente, solo es aplicable para facturas de compra electrónica: solo si el tipo de referencia es de tipo tributario y fue emitido por otro contribuyente.
 
-### ******En este caso el separador ~ esta en la linea  16.******
+### ******En este caso el separador ~ esta en la linea  20.******
 
-## Linea 17 (Datos adjuntos) 
+## Linea 21 (Datos adjuntos) 
 
 ****Dato adjunto 1:**** Dato adjunto 1 (Este dato se imprime en zona del receptor del documento).
 
@@ -222,6 +222,8 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Numero de Copias:**** Cantidad de copias que se imprimirán.
 
+### ******En este caso el separador ~ esta en la linea  22.******
 
+# **Al terminar el documento txt A es necesario Terminarlo con el caracter /**
 
 
