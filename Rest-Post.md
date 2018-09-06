@@ -3,7 +3,7 @@
 Ademas del main es necesario el metodo que esta en la zona inferior.
 
 
-````
+````java
 package test;
 
 import java.io.DataOutputStream;
@@ -36,11 +36,9 @@ public class TestPost {
                 doTrustToCertificates();  
                 InputStream input = new FileInputStream(file);
                 //documento convertido a string
-                StringWriter w = new StringWriter();
-                IOUtils.copy(input, w, "ISO-8859-1");
-                String archivo = w.toString(); 
+                String archivo = FileUtils.readFileToString(file);
                 //url del web service
-                HttpsURLConnection connection = (HttpsURLConnection) new URL(URL).openConnection(); 
+                HttpsURLConnection connection = (HttpsURLConnection) new URL(https://develop.ingefactura.cl/wsRest/web/com/dte).openConnection(); 
                                    
                 //parametros de envio
                 connection.setDoOutput(true);
@@ -59,11 +57,6 @@ public class TestPost {
                  
                 //respuesta del web service , este archivo es un xml el cual se debe des-marshalizar
                 InputStream salida = connection.getInputStream();
-                
-                //archivo es tomado y se convierte a String
-                StringWriter writer = new StringWriter();
-                IOUtils.copy(salida, writer, "ISO-8859-1");
-                String respuesta = writer.toString();
        
        } catch (FileNotFoundException ex) {
             ex.printStackTrace();
@@ -76,9 +69,9 @@ public class TestPost {
 
 ````
 
-EL siguiente metodo es necesario : 
+El siguiente metodo es necesario : 
 
-````
+````java
 static public void doTrustToCertificates() throws Exception {
         Security.addProvider(new com.sun.net.ssl.internal.ssl.Provider());
         TrustManager[] trustAllCerts = new TrustManager[]{
