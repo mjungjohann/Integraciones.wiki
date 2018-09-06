@@ -1,7 +1,5 @@
-# Txt A
+# Archivo de texto A
 ````java
-***
-
 33|805|2017-06-09|0|2|0|2|2017-07-30}
 76518460-6|SERVICIOS INTEGRALES DE SEGURIDAD PRIVADA LIMITADA|GIRO|749221|||VICTORIA|SANTIAGO CENTRO|SANTIAGO||}
 88888888-8||EMPRESA DE PRUEBA|GIRO|1|LOS LIBERTADORES 1233|COMUNA|SANTIAGO}
@@ -32,7 +30,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ## Campos
 
-## Primera linea (datos del documento)
+## linea 1 (datos del documento)
 ****Tipo de documento:****  En este campo debe ir el tipo de documento que se desea enviar.
 
 ****Folio del documento:**** En este campo debe ir el folio del documento.
@@ -49,7 +47,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Fecha de vencimiento:**** Fecha de vencimiento del documento.  Formato de la fecha:  YYYY-MM-DD(año-mes-dia).
 
-## Segunda Linea (datos emisor)
+## Linea 2 (datos emisor)
 
 ****Rut emisor:**** En este campo va el Rut del emisor. Debe ir sin puntos y con guión.
 
@@ -72,7 +70,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 ****Código del vendedor:**** En este campo va el nombre del usuario.
 
 
-## Tercera Linea (Datos del receptor)
+## Linea 3 (Datos del receptor)
 
 ****Rut Receptor:**** En este campo va el Rut del receptor, Recuerde que debe ir sin puntos y con guión.
 
@@ -90,7 +88,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Ciudad Comercial Receptor:**** Ciudad Receptor.
 
-## Cuarta Linea (Datos de transporte)
+## Linea 4 (Datos de transporte)
 
 ****Patente:**** Patente del vehículo donde se transportara los productos.
 
@@ -100,7 +98,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Comuna de destino:**** Comuna donde se deben ser transportados los productos.
 
-##  Quinta Linea (Datos Totales)
+##  Linea 5 (Datos Totales)
 
 ****Monto neto:**** En este campo va: La sumatoria de ítems afectos - descuentos globales + recargos globales (asignados a ítems afectos)
 
@@ -138,7 +136,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 # Separador de seccion ~ en la sexta linea.
 
-## Séptima linea
+## linea 7
 
 ****indicador de exención:**** En este campo va la exención, Ejemplo: 1,2,3,4,5,6.
 
@@ -162,6 +160,10 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Código de impuesto adicional:**** Código de impuesto adicional es para los productos los cuales poseen impuestos adicionales, como ejemplo: Diesel, Gasolina, margen de comercialización e "IVA anticipado faenamiento carne.
 
-### **Dependiendo de la cantidad de productos el separador de sección ~ , se debajo de **
+### ******Dependiendo de la cantidad de productos el separador de sección ~ , se ubicara debajo del ultimo producto. Los siguientes separadores tambien cumplen con esta regla.******
+
+### ******En este caso el separador esta en la linea 14.******
+
+## 
 
 
