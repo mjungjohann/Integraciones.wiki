@@ -1,3 +1,4 @@
+# Txt A
 ````txt
 SANTIAGO CENTRO|SANTIAGO||}
 88888888-8||EMPRESA DE PRUEBA|GIRO|1|O¥HIGINNS|COMUNA|SANTIAGO}
@@ -23,5 +24,5 @@ D|DESCUENTO|$|15360|0|}
 \
 ````
 
-El siguiente txt sera explicado desde izquierda a derecha.
+El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los campos están separados por el caracter |, antes y después de este caracter debe haber un dato.
 
