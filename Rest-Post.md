@@ -57,7 +57,7 @@ public class TestPost {
                 os.writeBytes(archivo);
                 os.close();
                  
-                //respuesta del web service en xml
+                //respuesta del web service , este archivo es un xml el cual se debe des-marshalizar
                 InputStream salida = connection.getInputStream();
                 
                 //archivo es tomado y se convierte a String
@@ -73,9 +73,13 @@ public class TestPost {
        
     }
     
-    
-    
-    static public void doTrustToCertificates() throws Exception {
+
+````
+
+EL siguiente metodo es necesario : 
+
+````
+static public void doTrustToCertificates() throws Exception {
         Security.addProvider(new com.sun.net.ssl.internal.ssl.Provider());
         TrustManager[] trustAllCerts = new TrustManager[]{
             new X509TrustManager() {
@@ -113,4 +117,7 @@ public class TestPost {
     
 }
 
+
 ````
+
+
