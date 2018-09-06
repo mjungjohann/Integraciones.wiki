@@ -11,4 +11,6 @@ Las peticiones son HTTPS Rest.El web service al ser un servicio rest se debe ind
 * PUT, para modificar un recurso.
 * DELETE, para eliminar un recurso.
 
-Ejemplo en java :
+Ejemplo en java:
+
+connection.addRequestProperty("Authorization","Bearer "+Token);
