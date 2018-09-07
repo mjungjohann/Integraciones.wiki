@@ -168,7 +168,7 @@ La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer
 
 
 ````
-# Boleta
+## Boleta
 
 ****Tipo de documento Electrónico:**** Es el Nº del tipo de documento codificado por el SII.(Largo Max 3)
 
@@ -178,4 +178,80 @@ La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer
 
 ****Indicador Servicio:****  El objetivo del indicador es identificar el tipo de transacción. (Largo Max 1).
 
-****Periodo Desde:**** 
+****Periodo Desde:**** Se usa para servicios periódicos.(Largo Max 10).
+
+****Periodo Hasta:**** Se usa para servicios periódicos.(Largo Max 10).
+
+****Fecha vencimiento**** Fecha de vencimiento (AAAA-MM-DD).Obligatorio, en caso de servicios periódicos domiciliarios.(Largo Max 10)
+
+****Rut receptor**** Rut del Cliente Receptor de la Boleta. Con guión y dígito verificador.(Largo Max 10)
+
+## TotalesTotales
+
+****Monto neto:**** Sólo es válido si el campo Indicador Montos Netos tiene el valor 2.(Largo Max 18)
+
+****Monto exento:****  Suma de Valor por línea de detalle para Indicador Exención=1.(Largo Max 18) 
+
+****IVA:**** Sólo es válido si Indicador Montos Netos tiene el valor 2 y la boleta no es exenta.(Largo Max 18)
+
+****Monto total:**** Monto total de la boleta.(Largo Max 18)
+
+****Monto no facturable:**** Corresponde a la suma de montos de bienes o servicios con Indicador exención = 2.(Largo Max 18)
+
+****Total período:**** Monto Total + Monto no Facturable.(Largo Max 18)
+
+****Saldo anterior:**** Saldo Anterior. Se incluye sólo con fines de ilustrar con claridad el cobro.(Largo Max 18)
+
+****Valor a pagar:**** Valor Cobrado. (Largo Max 18)
+
+## Boleta detalle
+
+****N° de Línea o N° Secuencia**** Número del ítem. Desde 1 a 1000.(Largo Max 4)
+
+****Código del ítem:**** Código del producto de acuerdo a tipo de codificación indicada en campo anterior.(Largo Max 35)
+
+****Nombre del ítem**** Nombre del producto o servicio.(Largo Max 80)
+
+****Indicador exención**** Indica si el servicio es exento o no afecto a impuesto o de monto no debe ser facturado.(Valor Max 1)
+
+****Cantidad:**** Cantidad del ítem en 12 enteros y 6 decimales.(Largo Max 18)
+
+****Precio Item:**** Precio con 16 enteros y 2 decimales.(Largo Max 18)
+
+****Dato****   Ingresar siempre en 0.
+
+****Monto Item:**** monto item.(Largo Max 18)
+
+
+****Tipo Código:**** Tipo de codificación utilizada Standard: EAN, PLU, DUN o Interna (Hasta 5 tipos de códigos).(Largo Max 10)
+
+****Unidad de Medida:****  Glosa con unidad de medida.(Largo Max 4)
+
+
+****Campo en Blanco**** **** El siguiente campo debe ir vacío (No quitar)****
+
+## BoletaDescRec
+
+****N° de Línea o N° Secuencia****  Número del ítem. Desde 1 a 20.(Largo Max 3)
+
+****Tipo de movimiento**** D(descuento) o R(recargo).(Largo Max 1)
+ 
+****Glosa****  Especificación de descuento o recargo.(Largo Max 45)
+
+****Tipo de valor**** % o $.(Largo Max 1)
+
+****Valor**** Valor del descuento o recargo en 16 enteros y 2 decimales. (Largo Max 18) 
+
+****Indicador exención****  Indica si el descuento o recargo afecta a ítems exentos o no afectos a IVA.(Largo Max 1)
+
+## Adicionales
+Esta zona del documento se usa para imprimir la Mesa, solo en el caso que existiera(Si no se desea usar esta zona se debe dejar vacío).
+EL nombre de la mesa se imprimirá en la boleta. Los datos que le siguen no aparecerán en la boleta.
+
+##  Observaciones
+Este campo debe quedar vacío.
+
+ 
+ 
+
+ 
