@@ -1,4 +1,6 @@
 * [Inicio](https://github.com/mjungjohann/Integraciones/wiki/Home)
+* [OnLine](https://github.com/mjungjohann/Integraciones/wiki/OnLine)
+* [OffLine](https://github.com/mjungjohann/Integraciones/wiki/Offline)
 * [Introducción WebService Rest](https://github.com/mjungjohann/Integraciones/wiki/WebService-Rest-Introducci%C3%B3n)
   * [POST Rest en java](https://github.com/mjungjohann/Integraciones/wiki/Rest-Post-java)
 * [Introducción WebService SOAP](https://github.com/mjungjohann/Integraciones/wiki/WebService-SOAP-Introducci%C3%B3n)
