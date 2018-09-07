@@ -4,10 +4,7 @@
 * [Introducción WebService SOAP](https://github.com/mjungjohann/Integraciones/wiki/WebService-SOAP-Introducci%C3%B3n)
   * [POST SOAP en java](https://github.com/mjungjohann/Integraciones/wiki/SOAP-POST-java)
 * [Tipos de Archivos](https://github.com/mjungjohann/Integraciones/wiki/Formato-de-archivos)
-  * [Txt A](https://github.com/mjungjohann/Integraciones/wiki/Txt-A)
-  * [Txt G](https://github.com/mjungjohann/Integraciones/wiki/Txt-G)
-  * [Txt M](https://github.com/mjungjohann/Integraciones/wiki/Txt-M)
-  * [Txt F](https://github.com/mjungjohann/Integraciones/wiki/Txt-F)
+  * [Txt](https://github.com/mjungjohann/Integraciones/wiki/Txt-A)
   * [Xml](https://github.com/mjungjohann/Integraciones/wiki/Xml)
 
 
