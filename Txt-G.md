@@ -1,4 +1,4 @@
-### Archivo de texto G
+# Archivo de texto G
 
 ````java
 ->Encabezado<-
