@@ -52,59 +52,59 @@
 
 ````
 
-****Línea 1:**** Tipo de documento.
+****Línea 1:**** Tipo de documento.(Largo Max 3)
 
-****Línea 2:**** Numero de folio.
+****Línea 2:**** Numero de folio.(Largo Max 10)
 
-****Línea 3:**** Fecha de emisión.
+****Línea 3:**** Fecha de emisión.(Largo Max 10)
 
-****Línea 4:**** Forma de pago.
+****Línea 4:**** Forma de pago.(Largo Max 1)
 
-****Línea 5:****  Fecha de Vencimiento.
+****Línea 5:****  Fecha de Vencimiento.(Largo Max 10)
 
-****Línea 6:**** Rut Emisor.
+****Línea 6:**** Rut Emisor.(Largo Max 10)
 
-****Línea 7:**** Razón Social.
+****Línea 7:**** Razón Social.(Largo Max 100)
 
-****Línea 8:**** Giro Emisor.
+****Línea 8:**** Giro Emisor.(Largo Max 80)
 
-****Línea 9:**** Acteto.
+****Línea 9:**** Acteto.(Largo Max 80)
 
-****Línea 10:**** Dirección Origen.
+****Línea 10:**** Dirección Origen.(Largo Max 60)
 
-****Línea 11:**** Comuna Origen.
+****Línea 11:**** Comuna Origen.(Largo Max 20)
 
-****Línea 12:****  Ciudad Origen.
+****Línea 12:****  Ciudad Origen.(Largo Max 20)
 
 ****Desde la línea 13 a la 15:**** Sin Dato.
 
-****Línea 16:**** Rut receptor.
+****Línea 16:**** Rut receptor.(Largo Max 10)
 
-****Línea 17:**** Razón social receptor.
+****Línea 17:**** Razón social receptor.(Largo Max 100)
 
-****Línea 18:**** Giro Receptor.
+****Línea 18:**** Giro Receptor.(Largo Max 40)
 
-****Línea 19:**** Dirección Receptor.
+****Línea 19:**** Dirección Receptor.(Largo Max 70)
 
-****Línea 20:**** Comuna Receptor.
+****Línea 20:**** Comuna Receptor.(Largo Max 20)
 
-****Línea 21:**** Ciudad Receptor.
+****Línea 21:**** Ciudad Receptor.(Largo Max 20)
 
-****Línea 22:**** Correo Receptor.
+****Línea 22:**** Correo Receptor.(Largo Max 80)
 
-****Línea 23:**** Código interno receptor.
+****Línea 23:**** Código interno receptor.(Largo Max 20)
 
 ****Desde la línea 24 a la 31:**** (Sin datos).
 
-****Línea 32:**** Monto neto.
+****Línea 32:**** Monto neto.(Largo Max 18)
 
-****Línea 33:**** Monto no afecto o Exento.
+****Línea 33:**** Monto no afecto o Exento.(Largo Max 18)
 
-****Línea 34:**** Tasa IVA.
+****Línea 34:**** Tasa IVA.(Largo Max 5)
 
-****Línea 35:**** IVA.
+****Línea 35:**** IVA.(Largo Max 18)
 
-****Línea 36:**** Monto Total.
+****Línea 36:**** Monto Total.(Largo Max 18)
 
 ****Desde la línea 37 a la 39:**** Sin dato.
 
@@ -114,23 +114,23 @@ El 43 esta reservado para detalles,cada detalle debe estar separado por el cará
 
 ****1**** Numero Línea detalle (desde 1, va en aumento).
 
-****2**** Descripción del ítem.
+****2**** Descripción del ítem.(Largo Max 1000)
 
-****3**** Cantidad del ítem.
+****3**** Cantidad del ítem.(Largo Max 18)
 
-****4**** Precio del ítem.
+****4**** Precio del ítem.(Largo Max 10)
 
-****5**** Descuento del producto.
+****5**** Descuento del producto.(5)
 
-****6**** Descuento del monto.
+****6**** Descuento del monto.(Largo Max 18)
 
-****7**** Monto ítem.
+****7**** Monto ítem.(Largo Max 18)
 
-****8**** Tipo código.
+****8**** Tipo código.(Largo Max 10)
 
-****9**** Valor Código.
+****9**** Valor Código.(Largo Max 35)
 
-****10**** código Impuesto adicional.
+****10**** código Impuesto adicional.(Largo Max 3)
 
 ##Linea Numero 47
 Con el numero 47 podrá agrega un correo de receptor. Al igual que en detalle después del carácter ~se ingresa el correo receptor
