@@ -1,5 +1,8 @@
 # Archivo de texto G
 
+
+# Este ejemplo es para factura
+
 ````java
 ->Encabezado<-
 33;11002;2017-07-07;0;0;15193311-4;LESLIE MARTINEZ OVIEDO;PROVISIONES;LOS ANDES 03 POB. PUERTA DEL SOL CERRO ROBLE;LOTA;CONCEPCION;;;;SUP;;;0;
